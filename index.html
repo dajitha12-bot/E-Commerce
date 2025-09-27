@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotton Candy Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating cotton candy elements -->
+    <div class="floating-cotton-candy" style="background: var(--pink); top: 10%; left: 5%;"></div>
+    <div class="floating-cotton-candy" style="background: var(--blue); top: 20%; left: 90%;"></div>
+    <div class="floating-cotton-candy" style="background: var(--purple); top: 70%; left: 10%;"></div>
+    <div class="floating-cotton-candy" style="background: var(--light-pink); top: 80%; left: 85%;"></div>
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">🍬</div>
+                    <h1>Cotton Candy Shop</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="cart-icon" id="cartIcon">
+                    🛒
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Sweet Dreams Made of Cotton Candy</h2>
+            <p>Discover our magical collection of fluffy, colorful cotton candy in various delightful flavors. Perfect for parties, gifts, or just treating yourself!</p>
+            <button class="btn">Shop Now</button>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products" id="products">
+            <!-- Products will be populated by JavaScript -->
+        </div>
+
+        <h2 class="section-title">Recommended For You</h2>
+        <div class="products" id="recommendations">
+            <!-- Recommendations will be populated by JavaScript -->
+        </div>
+    </div>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Your Shopping Cart</h2>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be populated by JavaScript -->
+            </div>
+            <div class="cart-total">
+                Total: $<span id="cartTotal">0.00</span>
+            </div>
+            <button class="btn checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Cotton Candy Shop. All rights reserved.</p>
+            <p>Made with ❤️ and lots of sugar!</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
